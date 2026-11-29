@@ -1,3 +1,60 @@
 @use "./variables.scss" as *;
 
-// put your custom CSS here!
+// "Return to home" link at the top of the left sidebar: logo + site name.
+.page-title {
+  margin: 0;
+
+  a {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+  }
+
+  a::before {
+    content: "";
+    flex: 0 0 auto;
+    width: 2.75rem;
+    height: 2.75rem;
+    // Relative to the stylesheet, so it works on both github.io/<repo> and the custom domain.
+    background: url("static/logo.svg") center / contain no-repeat;
+  }
+}
+
+// "Pages" list: show a flat list of pages instead of the vault's folders, and leave out the
+// homepage itself (the home link above already covers it).
+.explorer {
+  .nav-folder > .folder-container,
+  .tree-item-spacer,
+  .nav-file:has(> a[href$="/index"]) {
+    display: none;
+  }
+
+  .nav-folder-children {
+    margin: 0;
+    padding: 0;
+    border: none;
+  }
+}
+
+// Desktop: the page list keeps its full height; a long outline scrolls instead of squeezing it.
+@media all and not ($mobile) {
+  .left.sidebar {
+    .explorer {
+      flex: 0 0 auto;
+    }
+
+    .toc {
+      flex: 0 1 auto;
+      min-height: 0;
+      overflow-y: auto;
+    }
+  }
+}
+
+// Embedded SVGs (the banner) render inside <object>. Chrome paints an opaque white backdrop
+// behind them when the page is dark and the SVG isn't, so give the frame the SVG's own scheme.
+article object[type="image/svg+xml"] {
+  color-scheme: light;
+  max-width: 100%;
+  height: auto;
+}
