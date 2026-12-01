@@ -3,7 +3,7 @@ configuration:
   pageTitle: Krumpa Kultur
   pageTitleSuffix: " - Krumpa Kultur"
   enableSPA: true
-  enablePopovers: true
+  enablePopovers: false
   locale: en-US
   baseUrl: krumpakultur.com
   ignorePatterns:
