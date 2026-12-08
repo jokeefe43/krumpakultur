@@ -1,9 +1,8 @@
 ---
 publish: true
-permalink: index
-title: Krumpa Kultur
-created: 2026-09-16T17:01:49.537Z
-modified: 2026-11-29T18:38:49.366Z
+title: Krumpa Kultur Homepage
+created: 2026-12-07T11:25:05.802Z
+modified: 2026-12-08T19:21:39.527Z
 ---
 
 ![[zzresources/KrumpaKulturBannerV2.svg]]
@@ -30,7 +29,8 @@ modified: 2026-11-29T18:38:49.366Z
   - [North Africa 41 Sonnenblume](https://1drv.ms/b/c/4574E9DDB930EC5D/IQDrj2S20OHVTLQMZj6KsOd3AQU8vWb0W-GdVp1R6NpaZyY?e=JsbH3X) - Scenario brief from Mr. Barrick
 - **Round 1, Sicily 43, 28 SEP - 3 NOV**
 - **Round 2, Salerno 43, 3 NOV - 8 DEC**
+  - [Italy 1943](https://1drv.ms/b/c/4574E9DDB930EC5D/IQDOOHIhmiLCQIuAXH7FwybBAQtDjxGgBO0IAqpB2mkNi_U) - Scenario brief from Mr. Barrick
 - **Round 3, Kursk 43, TBP**
   <br>
 
-![[zzresources/EndBanner.webp]] <font size=5><b><p style="text-align:center;">NOW GO GET STUCK IN YA ZOGGIN' GITS!</p></font></b>
+![[zzresources/EndBanner.webp]] <font size=5><b><p style="text-align:center;">NOW GO GET STUCK IN YA ZOGGIN' GITS!</p></b></font>
