@@ -1,5 +1,6 @@
 ---
 publish: true
+permalink: index
 title: Krumpa Kultur Homepage
 created: 2026-12-07T11:25:05.802Z
 modified: 2026-12-08T19:21:39.527Z
